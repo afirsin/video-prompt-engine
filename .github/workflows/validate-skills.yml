@@ -1,0 +1,147 @@
+name: Validate Skills Structure
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-skills:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate skill directories
+        id: validate-dirs
+        run: |
+          echo "=== Validating skill directories ==="
+          
+          # Check that each skill has SKILL.md
+          MISSING_SKILL=0
+          for dir in skills/*/; do
+            SKILL_FILE="${dir}SKILL.md"
+            if [ ! -f "$SKILL_FILE" ]; then
+              echo "✗ Missing SKILL.md in $dir"
+              MISSING_SKILL=1
+            else
+              echo "✓ $(basename $dir) has SKILL.md"
+            fi
+          done
+          
+          if [ $MISSING_SKILL -eq 1 ]; then
+            echo "FAIL: Some skills are missing SKILL.md"
+            exit 1
+          fi
+          
+          echo "All skills have SKILL.md ✓"
+          
+      - name: Validate YAML frontmatter
+        run: |
+          echo "=== Validating YAML frontmatter ==="
+          
+          ERROR=0
+          for dir in skills/*/; do
+            SKILL_FILE="${dir}SKILL.md"
+            BASENAME=$(basename $dir)
+            
+            # Check frontmatter starts with ---
+            FIRST_LINE=$(head -1 "$SKILL_FILE")
+            if [ "$FIRST_LINE" != "---" ]; then
+              echo "✗ $BASENAME: SKILL.md must start with --- (YAML frontmatter)"
+              ERROR=1
+              continue
+            fi
+            
+            # Check for required fields
+            if ! grep -q "^name:" "$SKILL_FILE"; then
+              echo "✗ $BASENAME: missing 'name:' field in frontmatter"
+              ERROR=1
+            fi
+            if ! grep -q "^description:" "$SKILL_FILE"; then
+              echo "✗ $BASENAME: missing 'description:' field in frontmatter"
+              ERROR=1
+            fi
+            
+            # Check frontmatter closes with ---
+            if ! grep -q "^---$" "$SKILL_FILE"; then
+              echo "✗ $BASENAME: missing closing --- in frontmatter"
+              ERROR=1
+            fi
+            
+            # If no errors, show success
+            if [ $ERROR -eq 0 ] || grep -q "^name:" "$SKILL_FILE"; then
+              echo "✓ $BASENAME frontmatter is valid"
+            fi
+          done
+          
+          if [ $ERROR -eq 1 ]; then
+            echo "FAIL: Some skills have invalid frontmatter"
+            exit 1
+          fi
+
+      - name: Validate bilingual coverage
+        run: |
+          echo "=== Validating bilingual coverage ==="
+          
+          echo "Checking which skills have zh-CN translations..."
+          
+          TOTAL=$(ls -d skills/*/ | wc -l)
+          WITH_ZH=0
+          WITHOUT_ZH=""
+          
+          for dir in skills/*/; do
+            BASENAME=$(basename $dir)
+            ZH_FILE="${dir}zh-CN/SKILL.md"
+            if [ -f "$ZH_FILE" ]; then
+              echo "✓ $BASENAME: has zh-CN"
+              WITH_ZH=$((WITH_ZH + 1))
+            else
+              echo "○ $BASENAME: no zh-CN (missing)"
+              WITHOUT_ZH="$WITHOUT_ZH $BASENAME"
+            fi
+          done
+          
+          echo ""
+          echo "Bilingual coverage: $WITH_ZH / $TOTAL skills have zh-CN translations"
+          
+          # Warning only, not failure
+          if [ $WITH_ZH -lt $TOTAL ]; then
+            echo "WARNING: Some skills are missing zh-CN translations"
+            echo "Missing:$WITHOUT_ZH"
+          fi
+
+      - name: Check for required sections in SKILL.md
+        run: |
+          echo "=== Checking required sections ==="
+          
+          REQUIRED_SECTIONS=(
+            "2-Second Hook"
+            "Camera Movement"
+            "Lighting"
+            "Example"
+          )
+          
+          for dir in skills/*/; do
+            SKILL_FILE="${dir}SKILL.md"
+            BASENAME=$(basename $dir)
+            
+            for SECTION in "${REQUIRED_SECTIONS[@]}"; do
+              if grep -qi "$SECTION" "$SKILL_FILE"; then
+                echo "✓ $BASENAME: has '$SECTION'"
+              else
+                echo "✗ $BASENAME: missing '$SECTION' section"
+              fi
+            done
+          done
+
+      - name: Summary
+        run: |
+          echo ""
+          echo "=== Validation Summary ==="
+          echo "Total skills: $(ls -d skills/*/ | wc -l)"
+          echo "Skills with zh-CN: $(ls -d skills/*/zh-CN/SKILL.md 2>/dev/null | wc -l)"
+          echo ""
+          echo "✅ Validation complete"
