@@ -11,28 +11,11 @@ This skill guides you through generating music video and beat-synced visual cont
 
 **Seedance 2.0 on Higgsfield** is a revolutionary music-to-visual platform that understands beat timing, genre conventions, and audio-visual synchronization. Unlike general video generators, Seedance 2.0 on Higgsfield accepts direct audio input, allowing you to upload your track and reference specific timing, beats, and musical moments in your visual descriptions.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield: Core Capabilities
+## Music Video — Domain Guide
 
-### Audio Input & Beat Synchronization
-
-**Seedance 2.0 on Higgsfield** accepts audio file uploads and generates video synchronized to that audio. When working with Seedance 2.0 on Higgsfield:
-
-- **Upload your track as `@audio1`** in your prompt. This tells Seedance 2.0 on Higgsfield to analyze the audio and generate visuals that match the tempo, beat structure, and energy arc.
-- Reference **specific timing** in your description: "at 0:15 when the snare hits," "on the drop at 0:45," "during the bass breakdown from 1:20-1:50."
-- Describe **beat-specific visuals** that Seedance 2.0 on Higgsfield will synchronize automatically: "flash cut on every kick drum," "rotate 360° on the snare," "particle explosion on the drop."
-- Use **genre context** so Seedance 2.0 on Higgsfield understands visual conventions: "hip-hop style urban energy," "EDM rave aesthetic," "lo-fi nostalgic warmth."
-
-### Visual Understanding
-
-Seedance 2.0 on Higgsfield processes your prompts to understand:
-- Tempo and time signatures from the uploaded audio
-- Beat placement and syncopation
-- Genre-specific visual language
-- Energy crescendos and dynamic shifts
-- Narrative or abstract visual strategies
-- Performance movement and choreography
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with music video and beat-synchronized visual expertise.
 
 ---
 

@@ -15,23 +15,11 @@ Your brand is not what you say it is. It's what people believe it to be—and th
 
 This skill provides frameworks, templates, and real-world approaches for creating brand videos that resonate deeply and drive measurable business outcomes.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield: Specifications & Capabilities
+## Brand Story — Domain Guide
 
-**Platform:** Seedance 2.0 on Higgsfield
-**Best For:** Brand narratives, emotional storytelling, cinematic sequences, slow reveals, montage work
-**Ideal Video Length:** 60-120 seconds (brand films), 15-30 seconds (social clips)
-**Prompt Style:** Narrative, descriptive, emotionally specific
-**Strength:** Character moments, authentic dialogue, visual metaphor, emotional depth
-**Output Quality:** High-end, broadcast-ready cinematography
-
-**Key Advantages for Brand Stories:**
-- Rich emotional depth and character work
-- Authentic, human-centered narratives
-- Natural dialogue and interaction
-- Cinematic pacing and visual storytelling
-- Cultural specificity and nuance
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with brand storytelling expertise.
 
 ---
 

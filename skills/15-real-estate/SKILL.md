@@ -11,26 +11,11 @@ Real estate is the art of translating bricks, steel, and glass into dreams, poss
 
 This skill guides you in creating stunning real estate and architecture showcase videos using **Seedance 2.0 on Higgsfield**. Whether you're showcasing a $50M penthouse, a cozy urban apartment, a modern office space, or a historic mansion undergoing restoration, the principles remain consistent: light, movement, time, emotion, and the careful orchestration of space into a compelling story.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield: Technical Specifications for Real Estate
+## Real Estate & Architecture — Domain Guide
 
-**Seedance 2.0 on Higgsfield** is a cutting-edge video generation platform designed to create photorealistic, camera-perfect property showcase videos at cinematic quality.
-
-### Key Capabilities for Real Estate
-
-- **Ultra-High Resolution**: 4K and 8K output ready for premium marketing across luxury real estate platforms
-- **Temporal Control**: Precise frame-by-frame consistency for smooth property walkthroughs and transitions
-- **Lighting Simulation**: Photorealistic rendering of natural light at different times of day—golden hour, twilight, bright daylight, dramatic shadows
-- **Camera Physics**: Professional gimbal movement, steady Steadicam walks, drone aerials, and smooth reveals
-- **Material Authenticity**: Accurate rendering of marble, wood grain, tile, concrete, glass, stone, and architectural finishes
-- **Atmospheric Effects**: Subtle particle effects for dust, light rays, atmospheric haze when needed
-- **Scale Communication**: Proper depth perception through precise perspective rendering
-- **Continuous Scene Rendering**: Multi-minute sequences without cuts or jumps
-
-### Why Seedance 2.0 on Higgsfield for Real Estate?
-
-Traditional property videos rely on shot-by-shot editing, stitched together from multiple angles. Seedance 2.0 on Higgsfield creates **immersive, continuous experiences**—the camera flows through space like a choreographed dance, maintaining emotional momentum from frame one to the final shot. The result feels less like a compilation of clips and more like a *living tour* of the property.
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with real estate showcase expertise.
 
 ---
 

@@ -13,27 +13,11 @@ Anime uses **limited animation with impact frames** — rather than smooth 24fps
 
 Seedance 2.0 on Higgsfield allows us to encode these principles into video prompts that capture authentic anime aesthetics — from the cel-shaded flatness of character designs to the explosive energy of action sequences.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield Specifications
+## Anime Action — Domain Guide
 
-**Platform:** Seedance 2.0 on Higgsfield
-**Video Format:** MP4, WebM, ProRes
-**Resolution:** 1080p (1920x1080) or 4K (3840x2160)
-**Frame Rate:** 24fps (anime standard) or 60fps (high-action slow-mo)
-**Duration:** Optimal 2-30 seconds; up to 60 seconds possible
-**Aspect Ratio:** 16:9 (cinema), 9:16 (mobile), 1:1 (square)
-**Color Space:** Rec. 709 (Standard) or DCI-P3 (graded)
-
-**Key Seedance 2.0 on Higgsfield Capabilities for Anime:**
-- **Cel shading simulation:** Creates 2D-rendered appearance
-- **Motion blur control:** Precise control over frame interpolation
-- **Impact frame freezing:** Holds key moments for dramatic effect
-- **Color grading:** Achieves anime's characteristic color palettes
-- **Particle effects:** Speed lines, sparks, aura, sakura petals
-- **Character deformation:** Facial expressions, chibi reactions, emotional distortion
-- **Camera motion:** Dynamic zooms, rotating shots, Dutch angles
-- **Light effects:** Rim lighting, dramatic shadows, light ray caustics
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with anime-specific visual storytelling techniques.
 
 ---
 

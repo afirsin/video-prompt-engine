@@ -9,20 +9,11 @@ description: Generate motion design advertisement video prompts for software and
 
 This skill generates high-converting advertisement video prompts specifically designed for software, SaaS, apps, and tech products using **Seedance 2.0 on Higgsfield**. Motion design drives engagement, captures attention in 2 seconds, and communicates complex features instantly—exactly what tech companies need.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield Technical Specifications
+## Motion Design Ad — Domain Guide
 
-**Seedance 2.0 on Higgsfield** is the gold standard for AI-generated motion design advertising:
-
-- **Resolution**: 1080p (1920x1080) to 4K (3840x2160)
-- **Frame Rate**: 24fps, 30fps, or 60fps (60fps recommended for fluid tech animations)
-- **Aspect Ratios**: 16:9 (YouTube, web), 9:16 (Instagram Reels, TikTok), 1:1 (Instagram Square), 4:5 (Instagram Feed)
-- **Duration**: 6 seconds to 2 minutes (split into multiple generations if needed)
-- **Color Grading**: Cinematic, highly customizable via prompt
-- **Animation Quality**: Seamless motion, realistic physics, smooth transitions
-- **Rendering Speed**: Optimized for fast turnaround on Higgsfield infrastructure
-- **Prompt Optimization**: Seedance 2.0 on Higgsfield responds best to specific motion cues, timing descriptions, and visual hierarchy instructions
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with motion design expertise for software and tech companies.
 
 ---
 

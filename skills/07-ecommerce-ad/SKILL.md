@@ -7,39 +7,11 @@ description: Generate e-commerce product advertisement video prompts for Seedanc
 
 Welcome to the ultimate guide for creating viral product advertisement videos using **Seedance 2.0 on Higgsfield**. This skill transforms product marketing into cinematic storytelling that converts viewers into customers.
 
----
+{{> platforms/seedance }}
 
-## Header: Seedance 2.0 on Higgsfield for E-Commerce
+## E-Commerce Ad — Domain Guide
 
-**Seedance 2.0 on Higgsfield** is the gold standard for generating photorealistic, fast-rendering product advertisement videos. With extended generation times and pixel-perfect detail control, Seedance 2.0 on Higgsfield enables creators to produce:
-
-- High-fidelity product close-ups with texture detail
-- Multi-angle rotating showcases
-- Lifestyle integration with aspirational backgrounds
-- Smooth zoom and pan movements
-- Text overlay compatibility
-- Platform-optimized aspect ratios (9:16, 1:1, 16:9)
-
-Seedance 2.0 on Higgsfield handles the heavy lifting so you focus on creative strategy.
-
----
-
-## Seedance 2.0 on Higgsfield Technical Specifications
-
-**Video Capabilities:**
-- Resolution: Up to 1080p (optimized for social)
-- Duration: 6-60 seconds (typically 15-30s for ads)
-- Frame rate: 24fps (cinematic) or 30fps (web-optimized)
-- Color accuracy: 99% sRGB for product colors
-- Motion: Smooth camera movements, product rotations, zoom transitions
-- Text rendering: Crisp overlays, animations, typography effects
-
-**Seedance 2.0 on Higgsfield Advantages:**
-- Photorealistic rendering (no CGI artifacting)
-- Fast iteration for A/B testing
-- Seamless product-to-background transitions
-- Support for multiple product angles in single generation
-- Built-in text and CTA animation support
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with e-commerce product advertising expertise.
 
 ---
 

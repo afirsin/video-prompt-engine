@@ -3,77 +3,15 @@ name: seedance-cartoon
 description: Generate cartoon and animation style video prompts for Seedance 2.0 on Higgsfield. Use whenever the user wants cartoon, 2D animation, cel-shaded, hand-drawn, illustrated, flat animation, or motion graphics animation style video. Triggers on: cartoon, animation, cel shading, hand-drawn, illustrated, flat design animation, vector animation, retro cartoon, rubber hose, motion graphics, or any cartoon/animated style request. Use even for vague requests like "make it look animated" or "fun colorful style."
 ---
 
-# Seedance 2.0 on Higgsfield — Cartoon & Animation Prompt Generator
+{{> platforms/seedance }}
 
-Welcome to the ultimate guide for creating stunning cartoon and animation style video prompts for Seedance 2.0 on Higgsfield. Whether you're crafting whimsical character animations, dynamic action sequences, or minimalist motion graphics, this skill provides frameworks, templates, and deep creative guidance for generating animation-focused video prompts.
+## Cartoon & Animation — Domain Guide
 
-## Seedance 2.0 on Higgsfield Specifications
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with cartoon and animation expertise.
 
-**Seedance 2.0 on Higgsfield** is a generative AI video platform optimized for creating high-quality, stylized video content. For animation workflows, consider these core specifications:
+{{> foundation/hooks }}
 
-- **Native Frame Counts**: 24fps, 30fps, 48fps, 60fps (most natural for animation; 24fps = classic theatrical feel)
-- **Duration Sweet Spot**: 2–6 seconds (higher quality per frame than longer sequences)
-- **Resolution Support**: 1080p, 1440p, 4K (4K recommended for detailed hand-drawn styles)
-- **Color Depth**: Full 8-bit RGB color space (critical for vibrant cartoon palettes)
-- **Motion Vectors**: Seedance 2.0 on Higgsfield supports smooth interpolation and motion blur options
-- **Prompt Tokenization**: Detailed style descriptors are parsed separately from action descriptors
-- **Iteration Budget**: Test keyframes and style variations separately for faster refinement
-
-## 2-Second Hook Framework for Cartoon
-
-A compelling cartoon animation needs an immediate, eye-catching moment in the opening frames. The "2-second hook" is the opening 48–60 frames that captures attention through motion, expression, or visual transformation. Use at least ONE of the following hooks in every animation prompt:
-
-### Hook 01: Character Smash-Zoom
-The protagonist or key object violently zooms into the camera plane with exaggerated scale change and comedic impact frames. Triggers audience anticipation.
-
-*Prompt Integration*: "Character SMASH-ZOOMS directly into camera with cartoon impact frame, eyes bulging, motion blur trails"
-
-### Hook 02: Rubber Hose Stretch Entrance
-A character enters by impossibly stretching their limbs, body, or facial features. Deforms and snaps back into proportion with rubbery, physics-defying motion.
-
-*Prompt Integration*: "Character stretches across the screen like rubber hose animation, limbs extend and whip back into place"
-
-### Hook 03: Color Explosion
-A burst of vibrant color, sparkles, or gradient wash floods the screen. Creates visual pop and draws eyes to specific focal points.
-
-*Prompt Integration*: "Bright color explosion radiates outward, hot pink and electric yellow sparkles bloom across canvas"
-
-### Hook 04: Fourth-Wall Break
-Character breaks eye contact with the audience, glances directly at camera, winks, or acknowledges the "viewer" with exaggerated expression.
-
-*Prompt Integration*: "Character freezes, turns to camera with conspiratorial grin and winks, eyebrow raised"
-
-### Hook 05: Exaggerated Reaction Face
-An enormous facial expression change—eyes pop wide, mouth stretches, face contorts with emotion (shock, delight, horror). Holds for 0.3–0.5 seconds for comedic impact.
-
-*Prompt Integration*: "Face stretches into shocked expression, eyes become giant ovals, mouth drops open in silent scream"
-
-### Hook 06: Object Transforms Unexpectedly
-An inanimate object or background element suddenly morphs, grows, or shifts shape. Creates visual surprise and sets the tone for surreal/whimsical animation.
-
-*Prompt Integration*: "Cloud transforms into bird silhouette, ground waves like water, environment is alive and morphing"
-
-### Hook 07: Speed Line Burst
-A flurry of curved speed lines, motion trails, or streaks explode across the frame behind the primary action.
-
-*Prompt Integration*: "Speed lines burst radially outward, character performs rapid spin move with trailing motion blur"
-
-### Hook 08: Particle Shower / Confetti Cascade
-Rapid rain of sparkles, confetti, hearts, stars, or debris cascades down or erupts upward. Instantly signals celebration or magical moment.
-
-*Prompt Integration*: "Rainbow confetti and golden sparkles shower down in rapid cascade, covering half the screen"
-
-### Hook 09: Blink/Wink Cut
-Character's eyes slam shut, screen goes black for 0.1 seconds, then cut to new scene or angle. Fast, dynamic transition.
-
-*Prompt Integration*: "Character blinks hard, screen flashes black for one frame, instant cut to new perspective"
-
-### Hook 010: Gravity Flip / Environmental Inversion
-Gravity reverses, objects float upward, character defies physics mid-motion. Creates surreal, eye-catching moment.
-
-*Prompt Integration*: "Gravity inverts, character floats upward as ground becomes sky, environment flips with artistic swirl"
-
----
+> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on animation-specific hook variations with cartoon physics and timing.
 
 ## Cartoon Philosophy: Art Direction & Design Principles
 

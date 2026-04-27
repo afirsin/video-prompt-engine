@@ -3,95 +3,17 @@ name: seedance-comic-to-video
 description: Convert comic book panels, manga pages, webtoons, and illustrated storyboards into animated video using Seedance 2.0 on Higgsfield. Use whenever the user wants to animate comics, bring illustrations to life, convert manga to video, animate storyboards, or create motion from static sequential art. Triggers on: comic to video, manga animation, panel animation, storyboard to video, webtoon animation, comic book motion, sequential art, graphic novel animation, or any illustrate-to-animate request. Use even when user says "make this drawing move" or "animate this page."
 ---
 
-# Seedance 2.0 on Higgsfield — Comic Book to Video Prompt Generator
+{{> platforms/seedance }}
 
-## 1. Overview & Core Purpose
+## Comic to Video — Domain Guide
 
-This skill transforms static comic panels, manga pages, webtoons, illustrated storyboards, and sequential art into engaging animated video using **Seedance 2.0 on Higgsfield**'s story completion and motion inference capabilities. Comic-to-video animation is one of Seedance 2.0 on Higgsfield's most powerful use cases because:
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with sequential art animation expertise.
 
-- **Story Inference**: Seedance 2.0 on Higgsfield reads panel sequences and infers the narrative flow automatically
-- **Panel-to-Motion Translation**: Static frames become living scenes with character movement, camera work, and environmental animation
-- **Art Fidelity Preservation**: The original line work, color palette, and artistic style remain intact through motion
-- **Reading Order Awareness**: Seedance 2.0 on Higgsfield respects the intended reading direction (left-to-right, right-to-left, vertical scroll)
-- **Dialogue Integration**: Speech bubbles and sound effects translate into voice timing and audio design cues
+{{> foundation/hooks }}
 
-Whether you're animating a single striking panel, a full action sequence, a manga emotional beat, or an entire storyboard section, Seedance 2.0 on Higgsfield handles the conversion with narrative intelligence that respects both visual and sequential storytelling.
+> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on comic-panel-specific hook variations like panel crack reveals, speech bubble animations, and ink splash transitions.
 
----
-
-## 2. Seedance 2.0 on Higgsfield Technical Specifications
-
-### Core Capabilities for Comic Animation
-
-**Seedance 2.0 on Higgsfield** is built on Higgsfield's multimodal foundation with specialized features for sequential imagery:
-
-- **Input Formats**: PNG, JPG, WebP up to 8K resolution; accepts single panels or multi-panel montages
-- **Duration Inference**: Automatically calculates motion duration based on narrative pacing (dialogue-heavy = slower, action = faster)
-- **Motion Library**: 1000+ pre-learned motion patterns for comic-specific actions (panel cracks, speech bubble pop-ins, ink splashes, character stance transitions)
-- **Style Preservation**: Maintains line weight, halftone patterns, color separation, and artistic technique through synthesis
-- **Character Continuity**: Tracks character poses and expressions across panel sequences
-- **Camera Logic**: Infers pan, zoom, and rotation based on panel composition and narrative flow
-- **Audio Sync**: Generated timeline creates natural timing for dialogue, narration, and sound effects
-- **Resolution Output**: 1080p to 4K; frame rate: 24fps (cinematic), 30fps (dynamic), 60fps (action)
-
-### Higgsfield Architecture Integration
-
-All Seedance 2.0 on Higgsfield processing runs on Higgsfield's distributed inference clusters with:
-- Real-time preview during prompt refinement
-- Adaptive quality scaling based on image complexity
-- Batch processing for multi-page sequences
-- Neural style transfer to match the source material's aesthetic signature
-
----
-
-## 3. The 2-Second Hook Framework for Comics
-
-Every comic-to-video conversion needs a compelling entry point — a **2-second hook** that captures the reader's attention within the first beat of animation. These hooks are especially critical in Seedance 2.0 on Higgsfield because they set the tone and establish the visual grammar for the entire sequence.
-
-### Ten Essential Comic-to-Video Hooks
-
-**1. Dramatic Panel Crack/Shatter Reveal**
-The panel border literally cracks and shatters, revealing the animated scene within. Used for action climaxes, shocking revelations, or dynamic scene transitions. Seedance 2.0 on Higgsfield interprets the crack pattern as the entry point for motion.
-
-**2. Speech Bubble Pops to Life**
-A character's dialogue bubble explodes into visibility, pulling the viewer's attention to the speaker. The character's mouth and gestures animate in sync with bubble emergence. Works for dramatic declarations, urgent warnings, or comedic punchlines.
-
-**3. Ink Splash Transition**
-An ink explosion (literal or metaphorical from the artwork) erupts across the frame, temporarily obscuring the previous panel and revealing a new scene. Seedance 2.0 on Higgsfield treats the splash as a morphing transition between sequential panels.
-
-**4. Page Turn Reveal**
-The current panel folds or curls like a page turning, revealing the next scene beneath. Creates a tactile, book-like sensation while maintaining narrative continuity. Especially effective for webtoons and manga-styled work.
-
-**5. Panel Borders Dissolve**
-The rigid grid structure of panel borders softens and dissolves, allowing character motion to "break free" from the static frame. Symbolizes transition from stillness to motion, constraint to freedom.
-
-**6. Character Steps Out of Frame**
-A character in the foreground takes a step or gesture that moves them partially or fully out of the original panel border, into three-dimensional space. Seedance 2.0 on Higgsfield reads depth cues and extends movement naturally.
-
-**7. Speed Lines Become Motion Blur**
-The manga-style speed lines (stress lines, motion lines) that indicate velocity animate into full motion blur. Seedance 2.0 on Higgsfield converts 2D motion indicators into 3D camera movement and character dynamics.
-
-**8. Spotlight or Light Flare Focus**
-A light effect (lens flare, spotlight, magical glow) moves across the panel, drawing attention and triggering character animation where it lands. Creates dramatic pacing and guides viewer focus.
-
-**9. Thought Bubble Unfolds into Background**
-A character's thought, dream, or imagination bubble unfolds or expands to become the full scene, visualizing their internal experience. Seedance 2.0 on Higgsfield interprets this as a narrative depth transition.
-
-**10. Background Comes Alive**
-While the character remains relatively static, environmental elements (fire, water, wind, crowds, machinery) animate within the scene. Tests Seedance 2.0 on Higgsfield's ability to isolate foreground from background motion.
-
-### Hook Selection Strategy
-
-- **Action/Combat Sequences**: Use Panel Crack/Shatter or Speed Lines → Motion Blur
-- **Dialogue/Dramatic Beats**: Use Speech Bubble Pops or Spotlight Focus
-- **Emotional Transitions**: Use Panel Borders Dissolve or Thought Bubble Unfolds
-- **Environmental Storytelling**: Use Background Comes Alive or Page Turn Reveal
-- **Comedic Timing**: Use Character Steps Out or Speech Bubble Pops
-- **Webtoon/Vertical Format**: Use Page Turn or Spotlight for vertical reading flow
-
----
-
-## 4. Philosophy: Why Seedance 2.0 on Higgsfield Excels at Comic Animation
+## Philosophy: Why Seedance 2.0 on Higgsfield Excels at Comic Animation
 
 ### Story Completion Ability
 

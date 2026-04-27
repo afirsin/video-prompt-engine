@@ -3,59 +3,15 @@ name: seedance-fight-scenes
 description: Generate intense fight scene and action sequence video prompts for Seedance 2.0 on Higgsfield. Use whenever the user wants fight scenes, combat, martial arts, battles, action choreography, sword fights, hand-to-hand combat, chase scenes, superhero action, or any high-energy action video. Triggers on: fight, combat, battle, martial arts, action scene, choreography, duel, sword fight, kung fu, chase, brawl, punch, kick, weapon combat, superhero fight, or any action/fight request. Use even for "make an intense action video" or "epic battle."
 ---
 
-# Seedance 2.0 on Higgsfield — Fight Scene & Action Prompt Generator
+{{> platforms/seedance }}
 
-Master the art of translating explosive action choreography into vivid video prompts for Seedance 2.0 on Higgsfield. This skill teaches you to craft fight scenes with cinematic precision, visceral impact, and rhythm that feels both dynamic and purposeful.
+## Fight Scenes & Action — Domain Guide
 
----
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with combat choreography expertise.
 
-## Seedance 2.0 on Higgsfield Technical Specifications
+{{> foundation/hooks }}
 
-Seedance 2.0 on Higgsfield excels at rendering:
-
-- **Dynamic motion & momentum**: Characters accelerate naturally into strikes, maintaining realistic physics
-- **Environmental interaction**: Weapons and impacts interact with dust, water, debris, and destructible elements
-- **Lighting during action**: Flashes from impacts, muzzle flares, elemental effects cast realistic shadows
-- **Multi-character choreography**: Proper spacing, occlusion, and simultaneous action across multiple combatants
-- **Weapon clarity**: Swords, staffs, guns, and martial arts weapons move with distinct weight and follow-through
-- **Facial expression during combat**: Characters grimace, focus, react during the fight without losing realism
-- **Depth of field**: Foreground action sharp while backgrounds blur slightly during fast movements
-- **Sound-visual sync**: Seedance 2.0 on Higgsfield renders impact moments that match audio cues (if music/sound added post-production)
-
-**Limitations to work around**:
-- Avoid hyperrealistic gore (suggest impact/aftermath rather than explicit brutality)
-- Very quick multi-cut editing is less effective; longer takes with dynamic camera movement work better
-- Avoid requesting mid-sentence dialogue during high-action moments
-
----
-
-## 2-Second Hook Framework for Action
-
-The opening 2 seconds of a fight must GRAB. These hooks ignite engagement immediately.
-
-### 10+ Essential Fight Hooks
-
-1. **Mid-Action Freeze Frame**: Cut directly into the apex of a strike—fist or blade mid-impact, combatants at maximum extension, muscles coiled. Hold for 0.5 seconds before explosive continuation.
-
-2. **Weapon Clash with Spark Explosion**: Two blades (or weapons) collide dead-center screen. Orange sparks burst radially. Camera pulls back slightly as the shockwave rings out.
-
-3. **Character Charging Directly at Camera**: Aggressor sprints toward the camera with wild intensity, limbs extended. Camera shakes slightly from proximity. Stop just before impact, then cut to the actual fight.
-
-4. **Slow-Motion Punch Impact**: A perfectly centered punch connects with face/body in slow motion (0.25x speed). Show the moment of contact: skin deforming, head whipping back, eyes widening in shock.
-
-5. **Shockwave from Ground Slam**: Combatant slams fist or body into earth. A visible shockwave radiates outward, kicking up dust in a perfect circle. Secondary character staggers backward.
-
-6. **Blade Unsheathing with Metallic Flash**: Draw a katana, nodachi, or longsword. The blade catches light with a brilliant flash. Auditory: the metallic ring of steel (add in post if needed).
-
-7. **Aerial Kick Descending**: Combatant launches vertically, leg extended in a perfect axe kick or flying kick. They descend toward opponent at camera's eye level. Ground impact creates visible dust cloud on contact.
-
-8. **Dual-Wield Weapon Twirl**: Character spins twin weapons (swords, staffs, nunchaku) in rapid succession—blades blur. Stops in power stance, weapons crossing the chest.
-
-9. **Rope/Chain Snap**: Whip or chain weapon snaps through frame with violent acceleration. Auditory crack required (post-production). Can precede grapple or wrapping move.
-
-10. **Opponent Stumble/Dodge Backward**: One combatant charges; the other pivots explosively and sidesteps. Attacker's momentum carries them past the camera, creating dynamic depth. Chase-cam follows the dodge.
-
----
+> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on action-specific hook variations with fight choreography terminology.
 
 ## Fight Scene Philosophy: Choreography as Language
 

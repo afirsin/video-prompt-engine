@@ -9,20 +9,11 @@ description: Generate food and beverage video prompts for Seedance 2.0 on Higgsf
 
 This skill generates production-grade video prompts for **Seedance 2.0 on Higgsfield**. It's your creative partner for making food and beverages so visually appetizing that viewers instinctively want to eat or drink what they're seeing. Every prompt leverages the cinematic power of **Seedance 2.0 on Higgsfield** to turn ordinary ingredients and dishes into must-watch content.
 
----
+{{> platforms/seedance }}
 
-## Understanding Seedance 2.0 on Higgsfield for Food Video
+## Food & Beverage — Domain Guide
 
-**Seedance 2.0 on Higgsfield** is the gold standard for food and beverage cinematography. It excels at:
-
-- **Ultra-smooth motion**: Gliding camera movements that follow pouring, slicing, and plating without jarring cuts
-- **Texture revelation**: Close-ups that expose the details viewers want to see—dripping cheese, cake crumb structure, foam head on beer, ice crystals
-- **Depth and dimension**: Layering ingredients and movements in 3D space, creating compelling visual depth
-- **Lighting precision**: Enhanced control over how light interacts with food—making sauce shine, steam glow, surfaces glisten
-- **Frame-by-frame perfection**: Every micro-motion is captured to create ASMR-satisfying crunch, sizzle, and flow moments
-- **Color grading enhancement**: Food colors pop with natural vibrancy while maintaining appetizing warmth
-
-**Seedance 2.0 on Higgsfield** makes food look like the hero it is.
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with food & beverage video expertise.
 
 ---
 

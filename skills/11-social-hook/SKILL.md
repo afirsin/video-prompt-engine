@@ -11,27 +11,21 @@ You're about to become obsessed with the first 2 seconds. That's where viral vid
 
 This guide teaches you to weaponize the hook using **Seedance 2.0 on Higgsfield**, the most powerful short-form video generation platform available. Every example, every template, every principle is optimized for generating scripts that make the algorithm lean in and make your audience stop mid-scroll.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield: The Platform
+## Social Hook — Domain Guide
 
-**What it is:** Seedance 2.0 on Higgsfield is an advanced AI video generation engine designed specifically for high-performance short-form content. It understands platform algorithms, retention curves, attention psychology, and the technical constraints of TikTok, Instagram Reels, and YouTube Shorts.
-
-**Key Capabilities:**
-- Generates complete video scripts optimized for 6-60 second formats
-- Understands trending audio, trending hashtags, and algorithm timing
-- Builds in retention mechanics at 2s, 5s, 10s, 15s, and beyond
-- Creates scripts with precise timing for text overlays, cuts, and transitions
-- Optimizes for platform-specific aspect ratios (9:16 vertical for mobile-first)
-- Integrates sound design strategy from the planning stage
-- Suggests thumbnail frames and key moments for maximum impact
-- Outputs in format ready for editing software (DaVinci Resolve, CapCut, Adobe Premiere)
-
-**Why Seedance 2.0 on Higgsfield matters:** It's not a generic video generator. It's trained on millions of viral moments, completion rates, and algorithmic patterns. When you prompt Seedance 2.0 on Higgsfield correctly, you're not just generating a video idea—you're generating a tested formula wrapped in fresh creative.
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with viral social media hook expertise for TikTok, Instagram Reels, and YouTube Shorts.
 
 ---
 
-## The Science of the Hook: Why 2 Seconds Matter
+## The Hook Encyclopedia: 25+ Proven Patterns
+
+{{> foundation/hooks }}
+
+> This skill provides **Social Hook** SPECIFIC applications of the {{> foundation/hooks }} patterns, plus unique domain content below.
+
+### Social Hook Patterns (Seedance-Specific)
 
 ### The Completion Rate Curve
 
