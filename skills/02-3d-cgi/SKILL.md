@@ -7,11 +7,11 @@ description: Generate 3D CGI and rendered video prompts for Seedance 2.0 on Higg
 
 ## 3D CGI — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with 3D CGI rendering expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with 3D CGI rendering expertise.
 
-{{> foundation/hooks }}
+{{> shared/hooks }}
 
-> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on 3D CGI-specific hook variations using render engine terminology.
+> For standard hook patterns and the 2-second hook framework, see {{> shared/hooks }}. This skill focuses on 3D CGI-specific hook variations using render engine terminology.
 
 ## 3D CGI Prompt Philosophy
 

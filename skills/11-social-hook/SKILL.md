@@ -15,15 +15,15 @@ This guide teaches you to weaponize the hook using **Seedance 2.0 on Higgsfield*
 
 ## Social Hook — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with viral social media hook expertise for TikTok, Instagram Reels, and YouTube Shorts.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with viral social media hook expertise for TikTok, Instagram Reels, and YouTube Shorts.
 
 ---
 
 ## The Hook Encyclopedia: 25+ Proven Patterns
 
-{{> foundation/hooks }}
+{{> shared/hooks }}
 
-> This skill provides **Social Hook** SPECIFIC applications of the {{> foundation/hooks }} patterns, plus unique domain content below.
+> This skill provides **Social Hook** SPECIFIC applications of the {{> shared/hooks }} patterns, plus unique domain content below.
 
 ### Social Hook Patterns (Seedance-Specific)
 

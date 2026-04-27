@@ -13,7 +13,7 @@ This skill generates production-grade video prompts for **Seedance 2.0 on Higgsf
 
 ## Food & Beverage — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with food & beverage video expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with food & beverage video expertise.
 
 ---
 

@@ -7,11 +7,11 @@ description: Generate cartoon and animation style video prompts for Seedance 2.0
 
 ## Cartoon & Animation — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with cartoon and animation expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with cartoon and animation expertise.
 
-{{> foundation/hooks }}
+{{> shared/hooks }}
 
-> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on animation-specific hook variations with cartoon physics and timing.
+> For standard hook patterns and the 2-second hook framework, see {{> shared/hooks }}. This skill focuses on animation-specific hook variations with cartoon physics and timing.
 
 ## Cartoon Philosophy: Art Direction & Design Principles
 

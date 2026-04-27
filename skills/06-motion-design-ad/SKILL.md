@@ -13,7 +13,7 @@ This skill generates high-converting advertisement video prompts specifically de
 
 ## Motion Design Ad — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with motion design expertise for software and tech companies.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with motion design expertise for software and tech companies.
 
 ---
 

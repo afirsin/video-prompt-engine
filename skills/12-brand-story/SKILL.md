@@ -19,7 +19,7 @@ This skill provides frameworks, templates, and real-world approaches for creatin
 
 ## Brand Story — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with brand storytelling expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with brand storytelling expertise.
 
 ---
 

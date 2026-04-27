@@ -7,11 +7,11 @@ description: Generate cinematic film-style video prompts for Seedance 2.0 on Hig
 
 ## Cinematic — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with cinematic film-style expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with cinematic film-style expertise.
 
-{{> foundation/hooks }}
+{{> shared/hooks }}
 
-> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on cinematic-specific hook variations with film production terminology.
+> For standard hook patterns and the 2-second hook framework, see {{> shared/hooks }}. This skill focuses on cinematic-specific hook variations with film production terminology.
 
 ## Cinematic Prompt Philosophy
 

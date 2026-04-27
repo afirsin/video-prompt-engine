@@ -1,0 +1,83 @@
+{
+  "platforms": [
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "max_duration_seconds": 10,
+      "resolution": "1080p",
+      "max_images": 4,
+      "max_videos": 1,
+      "max_audio": null,
+      "reference_syntax": "[ref: NAME]",
+      "audio_sync": false,
+      "aspect_ratios": ["16:9", "9:16", "1:1"],
+      "notes": "Default platform. Kling 2.0 supports image-to-video, video extension, lip sync. 10s max for standard, 2min for extended mode (premium)."
+    },
+    {
+      "id": "seedance-higgsfield",
+      "name": "Seedance 2.0 on Higgsfield",
+      "max_duration_seconds": 15,
+      "resolution": "720p",
+      "max_images": 9,
+      "max_videos": 3,
+      "max_audio": 1,
+      "reference_syntax": "@material[NAME]",
+      "audio_sync": true,
+      "aspect_ratios": ["16:9", "9:16"],
+      "notes": "Original platform these skills were designed for. Supports synchronized audio, up to 9 reference images, 3 video clips."
+    },
+    {
+      "id": "runway-gen3",
+      "name": "Runway Gen-3 Alpha",
+      "max_duration_seconds": 10,
+      "resolution": "1080p",
+      "max_images": 1,
+      "max_videos": null,
+      "max_audio": null,
+      "reference_syntax": null,
+      "audio_sync": false,
+      "aspect_ratios": ["16:9", "9:16", "1:1"],
+      "notes": "Image-to-video and text-to-video. Motion brush for directional control. No native audio sync."
+    },
+    {
+      "id": "pika",
+      "name": "Pika Labs",
+      "max_duration_seconds": 4,
+      "resolution": "1080p",
+      "max_images": 1,
+      "max_videos": null,
+      "max_audio": null,
+      "reference_syntax": null,
+      "audio_sync": false,
+      "aspect_ratios": ["16:9", "9:16"],
+      "notes": "Short-form generation. Lip sync available. Modify region feature. Scene complexity limited at 4s."
+    },
+    {
+      "id": "sora",
+      "name": "Sora (OpenAI)",
+      "max_duration_seconds": 20,
+      "resolution": "1080p",
+      "max_images": 1,
+      "max_videos": null,
+      "max_audio": null,
+      "reference_syntax": null,
+      "audio_sync": false,
+      "aspect_ratios": ["16:9", "9:16", "1:1"],
+      "notes": "Text-to-video with strong narrative understanding. Longer max duration. No native reference image support yet."
+    },
+    {
+      "id": "general",
+      "name": "General / Custom",
+      "max_duration_seconds": 10,
+      "resolution": "1080p",
+      "max_images": null,
+      "max_videos": null,
+      "max_audio": null,
+      "reference_syntax": null,
+      "audio_sync": false,
+      "aspect_ratios": ["16:9", "9:16", "1:1"],
+      "notes": "Fallback with sensible defaults. Adjust values as needed for your platform."
+    }
+  ],
+  "default": "kling"
+}

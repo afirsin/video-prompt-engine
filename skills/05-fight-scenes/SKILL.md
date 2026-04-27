@@ -7,11 +7,11 @@ description: Generate intense fight scene and action sequence video prompts for 
 
 ## Fight Scenes & Action — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with combat choreography expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with combat choreography expertise.
 
-{{> foundation/hooks }}
+{{> shared/hooks }}
 
-> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on action-specific hook variations with fight choreography terminology.
+> For standard hook patterns and the 2-second hook framework, see {{> shared/hooks }}. This skill focuses on action-specific hook variations with fight choreography terminology.
 
 ## Fight Scene Philosophy: Choreography as Language
 
