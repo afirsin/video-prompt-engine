@@ -15,7 +15,7 @@ This skill guides you in creating stunning real estate and architecture showcase
 
 ## Real Estate & Architecture — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with real estate showcase expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with real estate showcase expertise.
 
 ---
 

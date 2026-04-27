@@ -11,7 +11,7 @@ Welcome to the ultimate guide for creating viral product advertisement videos us
 
 ## E-Commerce Ad — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with e-commerce product advertising expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with e-commerce product advertising expertise.
 
 ---
 

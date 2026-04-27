@@ -30,7 +30,7 @@ This skill generates production-grade product showcase videos using **Seedance 2
 
 ## Product 360 Showcase — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with product showcase expertise for turntable and multi-angle videos.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with product showcase expertise for turntable and multi-angle videos.
 
 ---
 

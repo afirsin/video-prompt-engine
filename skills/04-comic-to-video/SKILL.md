@@ -7,11 +7,11 @@ description: Convert comic book panels, manga pages, webtoons, and illustrated s
 
 ## Comic to Video — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with sequential art animation expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with sequential art animation expertise.
 
-{{> foundation/hooks }}
+{{> shared/hooks }}
 
-> For standard hook patterns and the 2-second hook framework, see {{> foundation/hooks }}. This skill focuses on comic-panel-specific hook variations like panel crack reveals, speech bubble animations, and ink splash transitions.
+> For standard hook patterns and the 2-second hook framework, see {{> shared/hooks }}. This skill focuses on comic-panel-specific hook variations like panel crack reveals, speech bubble animations, and ink splash transitions.
 
 ## Philosophy: Why Seedance 2.0 on Higgsfield Excels at Comic Animation
 

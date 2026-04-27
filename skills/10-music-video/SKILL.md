@@ -15,7 +15,7 @@ This skill guides you through generating music video and beat-synced visual cont
 
 ## Music Video — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with music video and beat-synchronized visual expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with music video and beat-synchronized visual expertise.
 
 ---
 

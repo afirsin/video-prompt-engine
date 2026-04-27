@@ -12,8 +12,7 @@ Each skill is a `SKILL.md` file in its own directory:
 
 ```
 skills/XX-skill-name/
-├── SKILL.md           # English version
-└── zh-CN/SKILL.md     # 简体中文 version
+└── SKILL.md           # English version
 ```
 
 #### Architecture: How Skills Work
@@ -25,13 +24,13 @@ Skills use **anchored references** to shared modules:
 
 ## [Skill Name] — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }},
-> {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }}
+> This skill combines {{> shared/hooks }}, {{> shared/camera }},
+> {{> shared/lighting }}, and {{> shared/sound }}
 > with [SKILL-SPECIFIC DOMAIN EXPERTISE].
 ```
 
 **DO:**
-- Reference shared foundation files (`{{> foundation/* }}`) for common knowledge
+- Reference shared foundation files (`{{> shared/* }}`) for common knowledge
 - Reference platform adapters (`{{> platforms/* }}`) for platform specs
 - Add skill-specific domain expertise (unique hooks, techniques, examples)
 
@@ -65,13 +64,13 @@ Skills use **anchored references** to shared modules:
 Ways to improve:
 - Add more example prompts
 - Fix prompt phrasing (based on actual generation tests)
-- Add new hook patterns (add to `foundation/hooks.md`)
+- Add new hook patterns (add to `shared/hooks.md`)
 - Improve platform-specific advice (update `platforms/*.md`)
 - Fix translation issues
 
 ### 3. Contribute to Foundation Modules
 
-Foundational knowledge lives in `foundation/`:
+Foundational knowledge lives in `shared/`:
 - `hooks.md` — viral hook patterns, psychology, platform optimization
 - `camera-movements.md` — 20+ camera techniques
 - `lighting-atmosphere.md` — 15+ lighting setups

@@ -15,7 +15,7 @@ Whether you're launching a collection, creating a lookbook, or building brand co
 
 ## Fashion Lookbook — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with fashion lookbook expertise.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with fashion lookbook expertise.
 
 ---
 

@@ -1,4 +1,4 @@
-🌐 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Português](README.pt.md) | [Türkçe](README.tr.md) | [繁體中文](README.zh-TW.md)
+🌐 **English** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Português](README.pt.md) | [Türkçe](README.tr.md)
 
 ---
 
@@ -25,7 +25,7 @@
 
 **video-prompt-engine** is a universal AI video prompt generation framework with 15 domain-specialized skills. Each skill combines professional-grade video knowledge (hooks, camera, lighting, sound) with domain expertise to generate production-quality prompts.
 
-**Architecture:** Skills reference shared **foundation** modules (hooks, camera, lighting, sound, timeline, composition) and **platform** adapters (Seedance, Runway, Kling, Sora) — eliminating 40–55% duplication while adding multi-platform support.
+**Architecture:** Skills reference shared **modules** (hooks, camera, lighting, sound, timeline, composition) and **platform** adapters (Seedance, Runway, Kling, Sora, Pika, General) — eliminating 40–55% duplication while adding multi-platform support.
 
 👉 **[Start creating on Higgsfield (Seedance 2.0)](https://higgsfield.ai/create/video?model=seedance_2_0)**
 
@@ -67,8 +67,6 @@
 | 14 | [Food & Beverage](skills/14-food-beverage/SKILL.md) | Food — restaurant, recipe, ASMR, appetite appeal |
 | 15 | [Real Estate](skills/15-real-estate/SKILL.md) | Property — tours, architecture, interior design |
 
-> 📝 Each skill has a Chinese version: `skills/XX-name/zh-CN/SKILL.md`
-
 ---
 
 ## 🚀 Quick Start
@@ -107,40 +105,41 @@ Claude (using the Cinematic skill) generates a 25+ line detailed prompt with:
 
 ```
 video-prompt-engine/
-├── README.md                          # Bilingual readme
+├── README.md                          # Main readme
 ├── LICENSE
-├── foundation/                        # Shared knowledge base
+├── shared/                            # Shared knowledge base
 │   ├── hooks.md                       # 25+ viral hook patterns
-│   ├── camera-movements.md            # 20+ camera techniques
-│   ├── lighting-atmosphere.md         # 15+ lighting setups
-│   ├── sound-design.md                # Audio elements
-│   ├── timeline-structure.md          # Beat mapping & retention
-│   └── composition.md                 # Framing & composition
-├── platforms/                        # Platform adapters
+│   ├── camera.md                      # 20+ camera techniques
+│   ├── lighting.md                     # 15+ lighting setups
+│   ├── sound.md                       # Audio elements
+│   ├── timeline.md                    # Beat mapping & retention
+│   ├── composition.md                  # Framing & composition
+│   ├── color-grading.md               # Color correction techniques
+│   ├── platform-specs.md             # Platform specifications
+│   └── common-mistakes.md            # Common prompt mistakes
+├── platforms/                         # Platform adapters
 │   ├── seedance.md                    # Seedance 2.0 on Higgsfield
 │   ├── runway.md                      # Runway Gen-3
 │   ├── kling.md                       # Kling 2.0
-│   └── sora.md                        # OpenAI Sora
-├── skills/                           # Domain expertise
-│   ├── 01-cinematic/
-│   │   ├── SKILL.md                  # English
-│   │   └── zh-CN/SKILL.md            # 简体中文
-│   ├── 02-3d-cgi/
-│   ├── 03-cartoon/
-│   ├── 04-comic-to-video/
-│   ├── 05-fight-scenes/
-│   ├── 06-motion-design-ad/
-│   ├── 07-ecommerce-ad/
-│   ├── 08-anime-action/
-│   ├── 09-product-360/
-│   ├── 10-music-video/
-│   ├── 11-social-hook/
-│   ├── 12-brand-story/
-│   ├── 13-fashion-lookbook/
-│   ├── 14-food-beverage/
-│   └── 15-real-estate/
-│       ├── SKILL.md
-│       └── zh-CN/SKILL.md
+│   ├── sora.md                       # OpenAI Sora
+│   ├── pika.md                       # Pika Labs
+│   └── general.md                    # General/custom platform
+├── skills/                            # Domain expertise (English only)
+│   ├── 01-cinematic/SKILL.md
+│   ├── 02-3d-cgi/SKILL.md
+│   ├── 03-cartoon/SKILL.md
+│   ├── 04-comic-to-video/SKILL.md
+│   ├── 05-fight-scenes/SKILL.md
+│   ├── 06-motion-design-ad/SKILL.md
+│   ├── 07-ecommerce-ad/SKILL.md
+│   ├── 08-anime-action/SKILL.md
+│   ├── 09-product-360/SKILL.md
+│   ├── 10-music-video/SKILL.md
+│   ├── 11-social-hook/SKILL.md
+│   ├── 12-brand-story/SKILL.md
+│   ├── 13-fashion-lookbook/SKILL.md
+│   ├── 14-food-beverage/SKILL.md
+│   └── 15-real-estate/SKILL.md
 └── assets/
     ├── banner.svg
     └── skill-map.svg
@@ -165,7 +164,7 @@ video-prompt-engine/
 │                                             │
 │  • Domain hook patterns (skill-specific)    │
 │  • Platform adapter reference               │
-│  • Foundation references ({{> foundation/*}})│
+│  • Foundation references ({{> shared/*}})│
 └──────────┬──────────────────┬────────────────┘
            │                  │
            ▼                  ▼
@@ -233,14 +232,13 @@ Reference syntax: `@material[name]`
 
 1. Create `skills/XX-new-skill/SKILL.md`
 2. Use `{{> platforms/seedance }}` for platform specs
-3. Use `{{> foundation/hooks }}` etc. for common knowledge
+3. Use `{{> shared/hooks }}` etc. for common knowledge
 4. Add skill-specific domain expertise (hooks, techniques, examples)
-5. Provide English + Chinese versions in `zh-CN/SKILL.md`
 
 ### Improving an Existing Skill
 
-- Add new hook patterns → add to `foundation/hooks.md`
-- Add new camera techniques → add to `foundation/camera-movements.md`
+- Add new hook patterns → add to `shared/hooks.md`
+- Add new camera techniques → add to `shared/camera.md`
 - Fix prompt phrasing → patch the skill file
 - Add platform-specific advice → update `platforms/*.md`
 
@@ -258,7 +256,7 @@ Reference syntax: `@material[name]`
 - **Skills:** 15 domain-specialized prompt skills
 - **Foundation modules:** 6 shared knowledge files
 - **Platform adapters:** 4 (Seedance, Runway, Kling, Sora)
-- **Total files:** 30 SKILL.md (15 EN + 15 ZH) + 10 foundation/platform files
+- **Total files:** 30 SKILL.md (15 EN + 15 ZH) + 10 shared/platform files
 - **Languages:** English + 简体中文
 
 ---

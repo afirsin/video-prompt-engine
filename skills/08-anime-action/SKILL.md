@@ -17,7 +17,7 @@ Seedance 2.0 on Higgsfield allows us to encode these principles into video promp
 
 ## Anime Action — Domain Guide
 
-> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with anime-specific visual storytelling techniques.
+> This skill combines {{> shared/hooks }}, {{> shared/camera }}, {{> shared/lighting }}, and {{> shared/sound }} with anime-specific visual storytelling techniques.
 
 ---
 
