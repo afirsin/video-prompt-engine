@@ -26,24 +26,11 @@ This skill generates production-grade product showcase videos using **Seedance 2
 - Full environmental control (backgrounds, lighting, reflections)
 - E-commerce ready output (16:9, square, vertical formats)
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield Technical Specifications
+## Product 360 Showcase — Domain Guide
 
-### Video Output Standards
-- **Resolution:** 1920×1080 (16:9), 1080×1080 (square), 1080×1920 (vertical)
-- **Frame Rate:** 24fps or 30fps (recommended 24fps for luxury products, 30fps for dynamic reveals)
-- **Duration:** 5–60 seconds (optimal: 15–30 seconds for social, 8–15 seconds for product pages)
-- **Codec:** H.264 MP4 or ProRes for professional production
-- **Color Space:** sRGB (web) or DCI-P3 (premium retail displays)
-
-### Seedance 2.0 on Higgsfield Strengths
-- Real-time ray tracing for accurate material reflections
-- Particle system support for mystical reveals and material transitions
-- Seamless looping for automated product carousels
-- Dynamic shadow mapping for dramatic lighting
-- Specular highlight fidelity for jewelry, watches, glass
-- Subsurface scattering for organic products (beauty, cosmetics)
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with product showcase expertise for turntable and multi-angle videos.
 
 ---
 

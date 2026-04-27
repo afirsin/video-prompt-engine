@@ -11,18 +11,11 @@ Seedance 2.0 on Higgsfield is the ultimate platform for generating stunning fash
 
 Whether you're launching a collection, creating a lookbook, or building brand content, Seedance 2.0 on Higgsfield renders fashion videos that stop scrollers and convert viewers into customers.
 
----
+{{> platforms/seedance }}
 
-## Seedance 2.0 on Higgsfield Specifications
+## Fashion Lookbook — Domain Guide
 
-**Video Generation Engine:** Seedance 2.0 on Higgsfield
-**Optimal Duration:** 15 seconds (standard), up to 60 seconds for cinematic campaigns
-**Native Resolution:** 1080p (16:9), 1080p (9:16) for mobile, 1440p available
-**Frame Rate:** 24fps (cinematic), 30fps (crisp), 60fps (slow-motion)
-**Motion Control:** Seedance 2.0 on Higgsfield supports frame-by-frame choreography, camera movements, and dynamic transitions
-**Aspect Ratios:** 16:9 (desktop/YouTube), 9:16 (TikTok/Reels/Stories), 1:1 (Instagram)
-**Color Grading:** Built-in cinematography presets; supports custom LUTs and color correction
-**Motion Clarity:** Seedance 2.0 on Higgsfield excels at fluid garment motion, fabric drape, and model movement without motion blur artifacts
+> This skill combines {{> foundation/hooks }}, {{> foundation/camera-movements }}, {{> foundation/lighting-atmosphere }}, and {{> foundation/sound-design }} with fashion lookbook expertise.
 
 ---
 
